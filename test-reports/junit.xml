@@ -1,0 +1,15 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="3.02894000000041">
+<testsuite name="quote.spec.ts" timestamp="2026-02-20T04:15:48.839Z" hostname="chromium" tests="1" failures="0" skipped="0" time="1.925" errors="0">
+<testcase name="Quote form - fill required fields and submit" classname="quote.spec.ts" time="1.925">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/quote-Quote-form---fill-required-fields-and-submit-chromium/test-finished-1.png]]
+
+[[ATTACHMENT|../test-results/quote-Quote-form---fill-required-fields-and-submit-chromium/video.webm]]
+
+[[ATTACHMENT|../test-results/quote-Quote-form---fill-required-fields-and-submit-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

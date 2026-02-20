@@ -1,0 +1,137 @@
+{
+  "config": {
+    "configFile": "/Users/mons/Development/TypeScriptPlay/ts_pom/typescript-playwright-bdd/playwright.config.ts",
+    "rootDir": "/Users/mons/Development/TypeScriptPlay/ts_pom/typescript-playwright-bdd/tests",
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": "/Users/mons/Development/TypeScriptPlay/ts_pom/typescript-playwright-bdd/playwright.setup.ts",
+    "globalTeardown": "/Users/mons/Development/TypeScriptPlay/ts_pom/typescript-playwright-bdd/playwright.teardown.ts",
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "html",
+        {
+          "outputFolder": "test-reports",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-reports/index.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "test-reports/junit.xml"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "/Users/mons/Development/TypeScriptPlay/ts_pom/typescript-playwright-bdd/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/Users/mons/Development/TypeScriptPlay/ts_pom/typescript-playwright-bdd/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.spec.ts"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "3way",
+    "version": "1.56.1",
+    "workers": 7,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "quote.spec.ts",
+      "file": "quote.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Quote form - fill required fields and submit",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1925,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-02-20T04:15:49.085Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/Users/mons/Development/TypeScriptPlay/ts_pom/typescript-playwright-bdd/test-results/quote-Quote-form---fill-required-fields-and-submit-chromium/test-finished-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/Users/mons/Development/TypeScriptPlay/ts_pom/typescript-playwright-bdd/test-results/quote-Quote-form---fill-required-fields-and-submit-chromium/video.webm"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/mons/Development/TypeScriptPlay/ts_pom/typescript-playwright-bdd/test-results/quote-Quote-form---fill-required-fields-and-submit-chromium/trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9056fc4f94c24a29ec09-f32fc8ddcff07e643a10",
+          "file": "quote.spec.ts",
+          "line": 4,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-02-20T04:15:48.582Z",
+    "duration": 3028.94000000041,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}
